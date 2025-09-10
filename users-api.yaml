@@ -1,0 +1,3 @@
+POST /api/v1/users/register
+POST /api/v1/auth/login
+GET /api/v1/users/me
